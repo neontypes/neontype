@@ -60,7 +60,7 @@ function buildHeadHtml(page) {
 }
 
 function pageUrlFor(page) {
-  return `${process.env.SITE_URL ?? 'https://neontype.app'}${page.path === '/' ? '/' : page.path}`;
+  return `${process.env.SITE_URL ?? 'https://neontypes.github.io'}${page.path === '/' ? '/' : page.path}`;
 }
 
 let homepageWritten = false;
