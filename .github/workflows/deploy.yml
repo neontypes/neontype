@@ -38,7 +38,7 @@ jobs:
       - name: Build NeonType
         run: npm run build
         env:
-          SITE_URL: https://neontypes.github.io/neontype
+          SITE_URL: https://neontypes.github.io
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
